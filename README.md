@@ -50,6 +50,13 @@ Decisions and reasoning are recorded here as they are made.
 | Client addressing | TBD | TBD |
 | Client access rules | TBD | TBD |
 
+Roadmap
+- [x] Hardware and prerequisites
+- [x] OS flashing and first boot
+- [ ] SSH access and hardening
+- [ ] VPN installation and configuration
+- [ ] Client setup and testing
+- [ ] Maintenance and security review
 
 ## Security note
 
