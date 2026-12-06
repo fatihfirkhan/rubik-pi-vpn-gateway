@@ -21,7 +21,7 @@ changes.
 1. Create a FreeDNS account and add an A record under a chosen
    subdomain. Set destination to 0.0.0.0 to be able to test if the dynamic IP assignment software works.
 
-   ![Freedns subdomain](images/04-dynamic-dns/ddclient_subdomain_register.png)
+   ![Freedns subdomain](../images/04-dynamic-dns/ddclient_subdomain_register.png)
 
 3. Install ddclient on the Pi: `sudo apt install ddclient`
 4. Edit `/etc/ddclient.conf` (sanitized example in
@@ -58,7 +58,7 @@ This file only controls whether the service runs and how often updates
 are checked. The credentials and hostname are set in `/etc/ddclient.conf`.
 The interval here (`300` seconds) matches `daemon=5m` in the main config.
 
- ![Freedns subdomain](images/04-dynamic-dns/ddclient_default.png)
+ ![ddclient default](../images/04-dynamic-dns/ddclient_default.png)
  
 5. Run a one-off update to do quick testing by reading the result: `sudo ddclient -daemon=0 -verbose -noquiet`
 
