@@ -18,7 +18,7 @@ ssh ubuntu@<pi-ip>
 ### 2. Replace the initial password
 The first two login attempts were rejected. The third was accepted and immediately forced a password change (administrator-enforced). After `passwd: password updated successfully`, the connection closed.
 
-![First login and forced password change](images/03-ssh-access-and-hardening/ssh_to_rubikpi_change_pass.png)
+![First login and forced password change](../images/03-ssh-access-and-hardening/ssh_to_rubikpi_change_pass.png)
 
 ### 3. Log in again with the new password
 The login banner reports Ubuntu 24.04 LTS on a `6.8.0-...-qcom` kernel (aarch64), which matches the image flashed in [02](02-flashing-the-os.md).
