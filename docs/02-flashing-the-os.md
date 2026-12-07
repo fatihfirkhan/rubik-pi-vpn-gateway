@@ -26,7 +26,7 @@ Selected image: **Ubuntu Server 24.04, build x03**
 7. Leave the PC undisturbed while flashing runs.
 8. Wait for the status **OS image Flash completed successfully**.
 
-![Qualcomm Launcher flashing](images/02-flashing-the-os/Qualcomm-Launcher-OS-flashing.png)
+![Qualcomm Launcher flashing](../images/02-flashing-the-os/Qualcomm-Launcher-OS-flashing.png)
 
 ## Launcher's "Configure Login" step
 After flashing, Launcher offers a login setup that requires a UART serial connection. A data-capable micro USB cable was not available, so the step stayed on "Disconnected" and was skipped. It is not required: the password was changed on the first SSH login instead (see [03](03-ssh-access-and-hardening.md)).
