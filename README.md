@@ -62,7 +62,7 @@ Decisions and reasoning are recorded here as they are made.
 - [x] Dynamic DNS
 - [x] CGNAT discovery (port forwarding not possible)
 - [x] WireGuard installation
-- [ ] Client testing on the home network
+- [x] Client testing on the home network
 - [ ] Remote access route (blocked by CGNAT)
 - [ ] SSH hardening
 
